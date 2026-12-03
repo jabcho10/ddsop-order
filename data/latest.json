@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:09:12+00:00",
+ "generated_at": "2026-12-03T22:14:13+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -427,7 +427,7 @@
     },
     {
      "date": "2026-12-03",
-     "close": 47.685,
+     "close": 47.62,
      "rec": {
       "strategy": "Pro3",
       "raw": "Pro3",
@@ -440,18 +440,18 @@
       "top": [
        {
         "date": "2025-04-28",
-        "similarity": 90.98
+        "similarity": 90.92
        },
        {
         "date": "2020-04-09",
-        "similarity": 89.11
+        "similarity": 89.02
        },
        {
         "date": "2024-08-15",
-        "similarity": 86.97
+        "similarity": 86.94
        }
       ],
-      "avg_similarity": 89.02,
+      "avg_similarity": 88.96,
       "low_similarity": false
      }
     }
