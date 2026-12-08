@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:27:31+00:00",
+ "generated_at": "2026-12-08T11:51:56+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -649,7 +649,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": 3.4431,
-       "Pro2": 4.2823,
+       "Pro2": 4.2824,
        "Pro3": 1.8114
       },
       "top": [
@@ -888,7 +888,7 @@
       "raw": "Pro3",
       "adjustments": [],
       "scores": {
-       "Pro1": 2.8208,
+       "Pro1": 2.8207,
        "Pro2": 1.9042,
        "Pro3": 3.1168
       },
