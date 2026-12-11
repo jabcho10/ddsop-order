@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:06:52+00:00",
+ "generated_at": "2026-12-11T12:13:08+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -74,7 +74,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -344,7 +344,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -374,7 +374,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
