@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:23:44+00:00",
+ "generated_at": "2026-12-12T11:27:51+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -44,7 +44,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -314,7 +314,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -344,7 +344,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -427,7 +427,7 @@
     },
     {
      "date": "2026-12-11",
-     "close": 33.87,
+     "close": 33.73,
      "rec": {
       "strategy": "Pro3",
       "raw": "Pro3",
@@ -440,18 +440,18 @@
       "top": [
        {
         "date": "2026-08-05",
-        "similarity": 90.48
+        "similarity": 90.38
        },
        {
         "date": "2025-04-23",
-        "similarity": 89.04
+        "similarity": 89.01
        },
        {
         "date": "2022-07-07",
-        "similarity": 88.06
+        "similarity": 88.01
        }
       ],
-      "avg_similarity": 89.19,
+      "avg_similarity": 89.13,
       "low_similarity": false
      }
     }
@@ -882,7 +882,7 @@
     },
     {
      "date": "2026-12-11",
-     "close": 46.48,
+     "close": 45.92,
      "rec": {
       "strategy": "Pro3",
       "raw": "Pro3",
@@ -894,19 +894,19 @@
       },
       "top": [
        {
-        "date": "2022-07-01",
-        "similarity": 96.49
+        "date": "2018-11-13",
+        "similarity": 96.84
        },
        {
-        "date": "2018-11-13",
-        "similarity": 96.2
+        "date": "2022-07-01",
+        "similarity": 96.7
        },
        {
         "date": "2022-03-09",
-        "similarity": 95.39
+        "similarity": 96.27
        }
       ],
-      "avg_similarity": 96.03,
+      "avg_similarity": 96.6,
       "low_similarity": false
      }
     }
