@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:56:24+00:00",
+ "generated_at": "2026-12-15T20:19:23+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -15,7 +15,7 @@
       "scores": {
        "Pro1": 1.716,
        "Pro2": 3.8195,
-       "Pro3": 5.7309
+       "Pro3": 5.7308
       },
       "top": [
        {
@@ -45,7 +45,7 @@
       "scores": {
        "Pro1": 1.716,
        "Pro2": 3.8195,
-       "Pro3": 5.7309
+       "Pro3": 5.7308
       },
       "top": [
        {
@@ -427,7 +427,7 @@
     },
     {
      "date": "2026-12-15",
-     "close": 32.08,
+     "close": 31.45,
      "rec": {
       "strategy": "Pro3",
       "raw": "Pro3",
@@ -440,18 +440,18 @@
       "top": [
        {
         "date": "2025-04-15",
-        "similarity": 90.97
+        "similarity": 92.05
        },
        {
         "date": "2026-07-24",
-        "similarity": 90.69
+        "similarity": 91.21
        },
        {
         "date": "2024-08-09",
-        "similarity": 89.2
+        "similarity": 90.02
        }
       ],
-      "avg_similarity": 90.29,
+      "avg_similarity": 91.09,
       "low_similarity": false
      }
     }
@@ -469,7 +469,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": 3.4431,
-       "Pro2": 4.2823,
+       "Pro2": 4.2824,
        "Pro3": 1.8114
       },
       "top": [
@@ -882,7 +882,7 @@
     },
     {
      "date": "2026-12-15",
-     "close": 44.64,
+     "close": 43.9795,
      "rec": {
       "strategy": "Pro3",
       "raw": "Pro3",
@@ -894,19 +894,19 @@
       },
       "top": [
        {
-        "date": "2022-03-09",
-        "similarity": 97.67
+        "date": "2018-11-12",
+        "similarity": 97.84
        },
        {
-        "date": "2018-11-12",
-        "similarity": 97.65
+        "date": "2022-03-09",
+        "similarity": 97.44
        },
        {
         "date": "2022-06-29",
-        "similarity": 96.89
+        "similarity": 96.57
        }
       ],
-      "avg_similarity": 97.4,
+      "avg_similarity": 97.28,
       "low_similarity": false
      }
     }
