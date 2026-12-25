@@ -1,40 +1,10 @@
 {
- "generated_at": "2026-12-25T01:43:47+00:00",
+ "generated_at": "2026-12-25T03:18:16+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "days": [
-    {
-     "date": "2026-12-03",
-     "close": 47.62,
-     "rec": {
-      "strategy": "Pro3",
-      "raw": "Pro3",
-      "adjustments": [],
-      "scores": {
-       "Pro1": 2.2432,
-       "Pro2": 4.1172,
-       "Pro3": 6.1138
-      },
-      "top": [
-       {
-        "date": "2025-04-28",
-        "similarity": 90.92
-       },
-       {
-        "date": "2020-04-09",
-        "similarity": 89.02
-       },
-       {
-        "date": "2024-08-15",
-        "similarity": 86.94
-       }
-      ],
-      "avg_similarity": 88.96,
-      "low_similarity": false
-     }
-    },
     {
      "date": "2026-12-04",
      "close": 38.2,
@@ -74,7 +44,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -104,7 +74,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": -0.8577,
-       "Pro2": 0.688,
+       "Pro2": 0.6881,
        "Pro3": 1.5697
       },
       "top": [
@@ -225,7 +195,7 @@
       "scores": {
        "Pro1": 3.3148,
        "Pro2": 4.4406,
-       "Pro3": 5.6904
+       "Pro3": 5.6903
       },
       "top": [
        {
@@ -255,7 +225,7 @@
       "scores": {
        "Pro1": 3.3148,
        "Pro2": 4.4406,
-       "Pro3": 5.6904
+       "Pro3": 5.6903
       },
       "top": [
        {
@@ -375,7 +345,7 @@
       "scores": {
        "Pro1": 2.479,
        "Pro2": 4.3876,
-       "Pro3": 6.2839
+       "Pro3": 6.2838
       },
       "top": [
        {
@@ -454,42 +424,42 @@
       "avg_similarity": 95.72,
       "low_similarity": false
      }
+    },
+    {
+     "date": "2026-12-24",
+     "close": 38.77,
+     "rec": {
+      "strategy": "Pro3",
+      "raw": "Pro3",
+      "adjustments": [],
+      "scores": {
+       "Pro1": 0.8001,
+       "Pro2": 3.3695,
+       "Pro3": 3.5334
+      },
+      "top": [
+       {
+        "date": "2026-08-18",
+        "similarity": 95.93
+       },
+       {
+        "date": "2024-08-28",
+        "similarity": 95.49
+       },
+       {
+        "date": "2022-05-26",
+        "similarity": 95.28
+       }
+      ],
+      "avg_similarity": 95.57,
+      "low_similarity": false
+     }
     }
    ]
   },
   "TQQQ": {
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "days": [
-    {
-     "date": "2026-12-03",
-     "close": 53.469,
-     "rec": {
-      "strategy": "Pro1",
-      "raw": "Pro1",
-      "adjustments": [],
-      "scores": {
-       "Pro1": 0.3967,
-       "Pro2": 0.1282,
-       "Pro3": -0.9704
-      },
-      "top": [
-       {
-        "date": "2019-01-07",
-        "similarity": 96.02
-       },
-       {
-        "date": "2022-06-01",
-        "similarity": 95.92
-       },
-       {
-        "date": "2022-02-09",
-        "similarity": 94.56
-       }
-      ],
-      "avg_similarity": 95.5,
-      "low_similarity": false
-     }
-    },
     {
      "date": "2026-12-04",
      "close": 49.2051,
@@ -890,7 +860,7 @@
       "scores": {
        "Pro1": 2.0479,
        "Pro2": 2.8667,
-       "Pro3": 2.0923
+       "Pro3": 2.0922
       },
       "top": [
        {
@@ -907,6 +877,36 @@
        }
       ],
       "avg_similarity": 96.4,
+      "low_similarity": false
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "close": 54.49,
+     "rec": {
+      "strategy": "Pro2",
+      "raw": "Pro2",
+      "adjustments": [],
+      "scores": {
+       "Pro1": 3.1834,
+       "Pro2": 4.0214,
+       "Pro3": 3.5261
+      },
+      "top": [
+       {
+        "date": "2022-07-19",
+        "similarity": 97.76
+       },
+       {
+        "date": "2020-11-16",
+        "similarity": 97.21
+       },
+       {
+        "date": "2022-11-14",
+        "similarity": 96.9
+       }
+      ],
+      "avg_similarity": 97.29,
       "low_similarity": false
      }
     }
