@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:16:58+00:00",
+ "generated_at": "2027-01-02T02:10:48+00:00",
  "engine_fee": 0.0007,
  "tickers": {
   "SOXL": {
@@ -75,7 +75,7 @@
       "scores": {
        "Pro1": 3.3148,
        "Pro2": 4.4406,
-       "Pro3": 5.6903
+       "Pro3": 5.6904
       },
       "top": [
        {
@@ -105,7 +105,7 @@
       "scores": {
        "Pro1": 3.3148,
        "Pro2": 4.4406,
-       "Pro3": 5.6903
+       "Pro3": 5.6904
       },
       "top": [
        {
@@ -649,7 +649,7 @@
       "adjustments": [],
       "scores": {
        "Pro1": 3.2779,
-       "Pro2": 3.0613,
+       "Pro2": 3.0614,
        "Pro3": 3.049
       },
       "top": [
@@ -678,7 +678,7 @@
       "raw": "Pro1",
       "adjustments": [],
       "scores": {
-       "Pro1": 2.4329,
+       "Pro1": 2.433,
        "Pro2": 2.337,
        "Pro3": 0.2285
       },
@@ -805,7 +805,7 @@
       "top": [
        {
         "date": "2019-01-23",
-        "similarity": 97.87
+        "similarity": 97.86
        },
        {
         "date": "2024-08-27",
@@ -816,7 +816,7 @@
         "similarity": 96.03
        }
       ],
-      "avg_similarity": 96.73,
+      "avg_similarity": 96.72,
       "low_similarity": false
      }
     },
